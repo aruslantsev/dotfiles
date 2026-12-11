@@ -31,6 +31,7 @@
 	autocorrect = prompt
 [commit]
 	verbose = true
+	gpgsign = true
 [rerere]
 	enabled = true
 	autoupdate = true
@@ -42,8 +43,6 @@
 	updateRefs = true
 [gpg]
 	format = ssh
-[commit]
-	gpgsign = true
 [format]
 	pretty = format:%C(cyan bold)%H%C(reset) %ci %C(italic)(%cr)%C(reset) %C(blue)%cn%C(reset) %C(auto,bold)%G?(%GT)%C(reset) %C(green)%s%C(magenta)%d%C(reset) %C(red)(%an)%C(reset) %C(yellow)[%p]%C(reset)
 [gpg "ssh"]

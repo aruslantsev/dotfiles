@@ -36,10 +36,12 @@ set indicator
 # set statuscolor brightcyan,black
 # set errorcolor brightred,white
 # set selectedcolor black,cyan
-# set numbercolor green,blac
+# set numbercolor green,black
 
-# Syntax highlihting
+# Syntax highlighting — enable the path that exists on this system
 include "/usr/share/nano/*.nanorc"
+# include "/opt/homebrew/share/nano/*.nanorc"
+# include "/usr/local/share/nano/*.nanorc"
 
 # Keys
 bind ^S writeout main

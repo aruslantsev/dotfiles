@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Editors / IDE
+*.swp
+*.swo
+.idea/
+.vscode/
+.fleet/
+*.code-workspace
+
+# Env / secrets (local overrides)
+.env
+.env.*
+!.env.example
+
+# Archives / logs
+*.log
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+*.7z
