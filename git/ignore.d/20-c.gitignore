@@ -1,0 +1,24 @@
+# Objects / libs
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.d
+*.dep
+
+# Autotools / Make leftovers
+*.lo
+*.la
+.libs/
+autom4te.cache/
+
+# CMake / out-of-tree builds
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+compile_commands.json
+.cache/
+build/
+out/
