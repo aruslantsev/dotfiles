@@ -54,6 +54,6 @@ Do **not** look for `shellrc` in this repository — it was moved out.
 
 ## Notes
 
-- `shell/.bash_logout` only clears the terminal; it does **not** kill `ssh-agent` (beautiful-shell keeps a shared agent).
+- `shell/.bash_logout` is a **demo**: it runs `ssh-agent -k` when `SSH_AGENT_PID` is set, then clears the terminal. Do **not** install it alongside beautiful-shell’s shared persistent agent — the first bash logout would kill the agent for other sessions. With beautiful-shell, omit this file or keep only `clear`.
 - Plasma System Monitor pages live under `system-configs` (Gentoo ExpertBook), not here.
 - Linux-oriented tools (htop/mc) are optional on macOS.

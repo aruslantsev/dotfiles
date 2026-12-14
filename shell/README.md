@@ -7,6 +7,6 @@ These are minimal login/alias files. The interactive shell framework (`shellrc`,
 | `.aliases` | Shared aliases; beautiful-shell sources `~/.aliases` |
 | `.bash_profile` | Login bash → source `~/.bashrc` |
 | `.profile` | POSIX login: source `~/.bashrc` when running bash (does not force-exec bash) |
-| `.bash_logout` | Clear terminal on logout (does not kill ssh-agent) |
+| `.bash_logout` | Demo logout: kills ssh-agent if `SSH_AGENT_PID` is set, then `clear`. Incompatible with beautiful-shell’s shared agent — do not use both as-is |
 
 Install via the repo root `./install.sh`, or symlink manually. Then install beautiful-shell for prompt and environment.
